@@ -1,0 +1,6 @@
+# 논문 PDF와 데이터는 올리지 않음
+*.pdf
+data/
+results/
+.ipynb_checkpoints/
+__pycache__/
